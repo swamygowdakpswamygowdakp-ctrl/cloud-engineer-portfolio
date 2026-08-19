@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #222;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #1f4e79;
+    border-bottom: 2px solid #1f4e79;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #333;
+    margin-top: 25px;
+}
+
+h4 {
+    color: #555;
+    margin-bottom: 5px;
+}
+
+ul {
+    line-height: 1.8;
+}
+
+a {
+    color: #1f4e79;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff6600;
+}
+
+main {
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+
+/* Skills */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background-color: #1f4e79;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skills span:hover {
+    transform: translateY(-3px);
+    background-color: #163a5a;
+}
+
+
+/* Courses */
+
+.courses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.courses span {
+    background-color: #e8f1f8;
+    color: #1f4e79;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* Projects */
+
+.project {
+    background-color: #f8fafc;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Project button */
+
+.project-link {
+    display: inline-block;
+    background-color: #1f4e79;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.project-link:hover {
+    background-color: #163a5a;
+    color: white;
+}
+
+
+/* Professional Profiles */
+
+.profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.profiles a {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.profiles a:hover {
+    background-color: #555;
+    color: white;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .profiles {
+        flex-direction: column;
+    }
+
+    .profiles a {
+        text-align: center;
+    }
+}
